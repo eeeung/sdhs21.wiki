@@ -11,6 +11,7 @@ page_사대부고1
 
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+* [방울토마토](https://namu.wiki/w/%EB%B0%A9%EC%9A%B8%ED%86%A0%EB%A7%88%ED%86%A0)
 
 # 수업 자료들
 
